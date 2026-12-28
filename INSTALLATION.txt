@@ -1,0 +1,9 @@
+Christines Gesundheits-App
+
+1. ZIP-Datei entpacken.
+2. Die Dateien index.html, manifest.webmanifest, icon-192.png und icon-512.png gemeinsam auf einem HTTPS-Webhost bereitstellen.
+3. Auf dem Samsung die HTTPS-Adresse in Chrome öffnen und über das Chrome-Menü Installieren wählen.
+
+WICHTIG: Die ZIP-Datei allein ist noch keine installierte App. Die Veröffentlichung ist noch nicht erfolgt. Die Web-App-Dateien sind öffentlich einsehbar, falls sie über einen öffentlichen Host bereitgestellt werden. Persönliche Einträge werden per localStorage auf dem Gerät gespeichert, nicht mit anderen Geräten synchronisiert. Vorhandene Einträge der bisherigen lokalen HTML-Datei werden nicht automatisch übernommen. Regelmäßig lokale Datensicherung vorsehen.
+
+Visual in this file was generated with Microsoft Copilot.
